@@ -10,7 +10,7 @@
     "typecheck": "pnpm -r run typecheck",
     "test": "tsx --tsconfig tsconfig.base.json --test packages/*/tests/*.test.*",
     "build": "node scripts/build-smoke.mjs",
-    "check": "pnpm typecheck && pnpm test && pnpm build && cargo test --workspace && pnpm build-storybook",
+    "check": "pnpm typecheck && pnpm test && pnpm build && cargo gc test --workspace && pnpm build-storybook",
     "storybook": "pnpm --filter @yoophi/explorer-kit-storybook dev",
     "build-storybook": "pnpm --filter @yoophi/explorer-kit-storybook build",
     "check:apps-architecture": "node scripts/check-app-architecture.mjs"
