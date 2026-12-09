@@ -80,7 +80,7 @@ console.log(`Starting Tauri dev server on ${devUrl}`);
 
 const child = spawn(
   "pnpm",
-  [...(process.env.TAURI_PACKAGE ? ["--filter", process.env.TAURI_PACKAGE] : []), "exec", "tauri", "dev", "--config", JSON.stringify(tauriConfig)],
+  [...(process.env.TAURI_PACKAGE ? ["--filter", process.env.TAURI_PACKAGE] : []), "exec", "tauri", "dev", "--runner", "cargo-gc", "--config", JSON.stringify(tauriConfig)],
   {
     cwd: rootDir,
     env: {
